@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+*.tmp
+.env
+.env.local
+coverage/
+*.tsbuildinfo
+.vscode/
+.idea/
+tmp/
+cache/
+/.metrics/node_modules
