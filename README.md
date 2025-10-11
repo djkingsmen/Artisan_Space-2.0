@@ -40,3 +40,5 @@ This is a platform for artisans to showcase and sell their products.
 
 This project is licensed under the MIT License.
 Additional feature added.
+
+Additional feature added.
